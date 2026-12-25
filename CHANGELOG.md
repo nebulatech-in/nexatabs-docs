@@ -2,6 +2,57 @@
 
 What changed in each public release of NexaTabs, written for users. NexaTabs supports Chrome and Edge, and both use the same build.
 
+## 2.0.1
+
+**Chrome Web Store:** live from 25 December 2026.
+**Edge Add-ons:** in review; Edge updates NexaTabs automatically once Microsoft approves it.
+
+The first release of NexaTabs 2: your browser work, your knowledge, your AI.
+
+### Permissions
+
+- **New: unlimitedStorage.** Lifts the browser's default 10 MB limit on NexaTabs' local storage, so notes and saved text can grow. Browsers show no install warning for it, and nothing leaves your device.
+- **Bookmarks is now optional.** NexaTabs asks for it only when you choose to import bookmarks. It only reads your bookmarks; it never creates, edits or deletes them.
+- No new site access. A small script answers **Add selection to NexaTabs note** only when you use it, and reads nothing otherwise.
+
+See [PRIVACY.md](PRIVACY.md) for details.
+
+### New
+
+- **A calmer dashboard, led by Zen:** the Zen layout is now the dashboard itself, so there is no mode to switch on or off. The top bar holds the menu (☰), search (Ctrl+K), **Notes**, a **Details** switch and **New**. Click anywhere on a card to open its workspace. **Details** adds page icons and the first page titles to every card, and NexaTabs remembers your choice. The menu holds Home, Notes, Archive, Recently deleted, Organize open tabs, Local backups, Settings and Help.
+- **Archive:** a workspace's ⋯ menu → Archive hides it from the dashboard, the popup and the right-click menus without deleting anything. An open workspace is saved and closed first. Search still finds archived workspaces, marked Archived, and Menu → Archive lists them with Restore and Open. Workspaces you have not opened for 30 days are suggested there (never pinned or open ones, or your Quick target); **Keep** stops suggesting one.
+- **Recently deleted:** deleted workspaces stay for 30 days, with Restore, Delete now and Empty Recently deleted.
+- **When you switch to another workspace** (Settings → General): collapse the previous workspace's tabs (as before), unload them to free memory while they stay in the tab bar, or save and close them.
+- **Add selection to NexaTabs note:** select text on a page, right-click and choose a workspace or **Note for this site**. The text is saved as a quote with the page title, link and date.
+- **Site notes:** a note for a whole site or one page. The popup shows it when you are on that site, and the NexaTabs icon shows a small dot.
+- **Notes page:** workspace notes and site notes in one searchable list on the dashboard.
+- **Copy as AI brief:** a workspace's ⋯ menu copies a clean Markdown brief of its page titles and links, and optionally its saved links and notes, to paste into the AI tool you choose. Tracking parameters and sign-in pages are left out, and Accounts session details are never included. NexaTabs does not read your pages or run any AI.
+- **Export as Markdown:** save one workspace as a readable `.md` file.
+- **Knowledge folder** (Settings → Data): NexaTabs keeps one Markdown file per workspace, plus a `README.md` index, in a folder you choose on your computer. It writes while the dashboard is open, or when you press **Write now**. It never overwrites a file you edited or a file it did not create.
+- **Where was I?:** a workspace's ⋯ menu shows when you last opened it, the pages you used most recently in it, and the latest part of its notes. NexaTabs records only the page link and time when a page in the workspace becomes active (at most 100 pages per workspace, on your device). It never reads the pages.
+- **Bookmarks import as saved links:** the import wizard adds bookmarks as a workspace's saved links instead of opening them as tabs. Folders are no longer split at 100 links.
+- **Move to tabs:** open one saved link, or all of them, as tabs in the workspace.
+- **Accounts on the dashboard:** turn Accounts (same site · multiple logins, experimental) on or off from a workspace's ⋯ menu on the dashboard, not only in the popup.
+- **Alt+Shift+N** opens the popup with search ready. Type a name and press Enter to open the first match.
+
+### Changed
+
+- **Popup:** rows show only Save and Close (when the workspace is open), details and ⋯. Everything else is in ⋯, grouped the same way as on the dashboard. Organize moved to the header (✦), and Comfortable/Compact moved to Settings.
+- **One word for links:** "workspace bookmarks" are now called **saved links**.
+- **Backups** now include site notes, saved text and Recently deleted, from the popup and the dashboard alike. Website icons are no longer stored in the file, which makes backups much smaller. Backups made with earlier versions still import.
+- Notifications for saved text say where it went, and clicking one opens the dashboard's Notes page.
+
+### Removed
+
+- The "workspaces need attention" banner and its settings. Archive suggestions replace it.
+- The Switch, Organize and Stash tiles on the dashboard, the list/cards layout toggle, Exit Zen Mode, and the Smart suggestions setting, which had no visible effect.
+
+### Fixed
+
+- Popup Export backup now includes site notes, saved text and Recently deleted, and popup Import backup restores them.
+- A card's ⋯ menu no longer opens underneath that card's open Notes panel.
+- Workspace names with "&" show correctly in the right-click menu.
+
 ## 1.0.3
 
 **Chrome Web Store:** live from 8 November 2026.
