@@ -14,7 +14,7 @@ NexaTabs supports Chrome and Edge. Both use the same NexaTabs build. NexaTabs is
 
 ## Key features
 
-> NexaTabs 2.0.1 is in review at the Chrome Web Store and Edge Add-ons. This list describes 2.0.1; your browser updates NexaTabs automatically once it is approved. See [CHANGELOG.md](CHANGELOG.md).
+> This list describes NexaTabs 2.0.1, live on the Chrome Web Store from 25 December 2026. On Edge it arrives automatically once Microsoft approves it in Edge Add-ons. See [CHANGELOG.md](CHANGELOG.md).
 
 - **Workspaces:** Save a full set of tabs as a named workspace and switch projects in one click or with Alt+Q, without rebuilding your session. Switching restores saved URLs; unsaved in-page form data is not kept.
 - **A calm dashboard:** Your workspaces come first, as compact cards over an optional scenic or custom wallpaper. Turn on **Details** to see page icons and titles; the menu (☰) holds Notes, Archive, Recently deleted, backups, Settings and Help.
