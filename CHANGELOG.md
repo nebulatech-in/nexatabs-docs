@@ -2,6 +2,33 @@
 
 What changed in each public release of NexaTabs, written for users. NexaTabs supports Chrome and Edge, and both use the same build.
 
+## 2.0.2
+
+**Chrome Web Store and Edge Add-ons:** rolling out from 28 December 2026. Your browser updates NexaTabs automatically.
+
+No new permissions.
+
+### New
+
+- **Notes, organised like a notes app:** Menu (☰) → Notes shows every workspace note and site note in one list, newest edit first, with All, Workspaces and Sites filters and search. Click a note to edit it in one editor beside the list; notes save as you type. Workspaces with an empty note no longer fill the list, and **+ Note** starts a note for a workspace that has none. On narrow windows you see the list first, then the note.
+- **Copy and Download .md for notes:** copy a note to your clipboard, or save it as a Markdown file with the same front matter as Knowledge folder files.
+- **Your ask in Copy as AI brief:** an optional box at the top for what you want from the AI. Your ask goes first in the brief, under Task; your last few asks come back as one-click chips. Leave it empty for a plain brief.
+- **Knowledge folder works with Obsidian:** each workspace file is tagged `nexatabs` in its front matter, and Settings → Data explains how to use a folder inside an Obsidian vault or with an AI desktop app that reads files. NexaTabs never sends the files anywhere.
+- **12 interface languages:** Portuguese (Brazil), Italian, Dutch, Polish, Japanese, Korean, Chinese (Simplified) and Hindi join English, German, French and Spanish. NexaTabs follows your browser's language, or choose one in Settings → Appearance → Language.
+- **Built-in dashboard colors:** six wallpaper colors (NexaTabs, Dusk, Ocean, Forest, Ember, Graphite) that need no images and no internet. Unsplash and your own image are still there.
+
+### Changed
+
+- **Import wizard:** redesigned to match the rest of NexaTabs, in light and dark, with a step indicator, and translated into all 12 languages, including the names it gives imported workspaces.
+- **Settings and menu pages** share one layout and width; Help questions open with a chevron.
+- **Popup:** follows the dashboard's Details switch, and the search box has a thinner focus ring.
+- **Quick Note** follows your light or dark theme.
+- **Smaller saves:** large page icons saved with workspaces are shrunk to 32 px, so NexaTabs uses less storage.
+
+### Fixed
+
+- The dashboard counts Accounts logins correctly: a workspace with three WhatsApp Web logins shows 3 accounts, not 0.
+
 ## 2.0.1
 
 **Chrome Web Store:** live from 25 December 2026.
