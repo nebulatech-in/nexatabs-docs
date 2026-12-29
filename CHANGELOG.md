@@ -4,7 +4,8 @@ What changed in each public release of NexaTabs, written for users. NexaTabs sup
 
 ## 2.0.2
 
-**Chrome Web Store and Edge Add-ons:** rolling out from 28 December 2026. Your browser updates NexaTabs automatically.
+**Chrome Web Store:** live from 29 December 2026.
+**Edge Add-ons:** in review; Edge updates NexaTabs automatically once Microsoft approves it.
 
 No new permissions.
 
