@@ -1,6 +1,6 @@
 # NexaTabs permissions and privacy
 
-This page explains, in plain words, what each NexaTabs permission is used for and how NexaTabs loads website icons. It applies to NexaTabs 2.0.1 on Chrome and Edge. For the full legal text, read the [NexaTabs Privacy Policy](https://www.nexatabs.com/privacy-policy).
+This page explains, in plain words, what each NexaTabs permission is used for and how NexaTabs loads website icons. It applies to NexaTabs 2.0.1 and 2.0.2 on Chrome and Edge (2.0.2 added no permissions). For the full legal text, read the [NexaTabs Privacy Policy](https://www.nexatabs.com/privacy-policy).
 
 ## Where your data lives
 
